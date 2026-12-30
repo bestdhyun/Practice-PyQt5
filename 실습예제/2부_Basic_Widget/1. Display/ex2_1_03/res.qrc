@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="icon">
+    <file>../images/border.png</file>
+    <file>../images/pattern.png</file>
+    <file>../images/setting.png</file>
+    <file>../images/cat.png</file>
+  </qresource>
+</RCC>
